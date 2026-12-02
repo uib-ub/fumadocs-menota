@@ -18,8 +18,7 @@ export const translations = i18n
     },
     no: {
       displayName: 'Norsk',
-      "Choose a language(language switcher)": 'Velg språk:',
-      "Choose a language(language switcher)(aria-label)": 'Velg språk'
+      "Choose a language(language switcher)": 'Velg språk:'
     }
   });
 
