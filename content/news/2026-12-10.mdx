@@ -2,6 +2,11 @@
 title: Ny nettside for Menota (2026-12-10)
 author: Robert K. Paulsen
 date: 2026-12-10
+changeLog:
+ - date: 2026-12-11
+   author: Robert K. Paulsen
+   changes:
+    - Added a note about problems retrieving resources (e.g. entity lists and schemas).
 ---
 
 # Ny nettside for Menota
@@ -23,3 +28,14 @@ som med rammeverket Fumadocs genererer de statiske nettsidene fra lettleste Mark
 Etter hvert vil vi også modernisere og omstrukturere innholdet på nettsiden.
 
 God jul!
+
+## Kjente problemer
+
+- Dersom du bruker Oxygen XML Editor (eller kanskje andre programvarer), 
+  kan det hende at editoren ikke finner ressurser som entitetslister og RNG-skjemaer
+  som ligger Menotas domene `https://www.menota.org`.
+  Dette er fordi Oxygen åpenbart lagrer ressursenes IP-adresser i en cache, 
+  og Menotas domene har fått en ny IP.
+  Problemet kan løses ved å tømme cachen i Oxygen, 
+  f.eks. ved å slå applikasjonen av og på igjen.
+  Takk for beskjed, Odd Einar Haugen.
